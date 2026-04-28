@@ -262,24 +262,6 @@ ShopEase/
 
 ---
 
-## 🔌 REST API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/api/auth/login` | Login / auto-register user |
-| `GET` | `/api/products` | Get all active products |
-| `GET` | `/api/products/all` | Get all products (admin) |
-| `POST` | `/api/products` | Add new product |
-| `PUT` | `/api/products/{id}/price` | Update product price |
-| `PUT` | `/api/products/{id}/status` | Activate / deactivate product |
-| `GET` | `/api/users` | Get all users |
-| `POST` | `/api/users` | Add new user |
-| `PUT` | `/api/users/{id}/status` | Activate / deactivate user |
-| `POST` | `/api/orders` | Place a new order |
-| `GET` | `/api/orders` | Get all orders |
-| `GET` | `/api/dashboard/stats` | Get admin dashboard KPIs |
-
----
 
 ## 🎨 Design Highlights
 
@@ -299,12 +281,6 @@ ShopEase/
 - 🎓 Computer Science Student
 - 💼 Full-Stack Developer
 - 📧 Open to internship and job opportunities
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
