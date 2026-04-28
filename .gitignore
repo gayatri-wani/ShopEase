@@ -1,0 +1,21 @@
+# Node
+shopease/node_modules/
+shopease/dist/
+
+# Java
+shopease-backend/target/
+shopease-backend/*.class
+
+# Python
+shopease-analytics/__pycache__/
+shopease-analytics/*.pyc
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
